@@ -1,0 +1,16 @@
+ticket_id,created_at,customer_name,customer_email,subject,message,category,urgency,assigned_team
+1,2026-04-21 10:15:00,Ana López,ana.lopez@email.com,No puedo entrar a mi cuenta,Intento iniciar sesión desde ayer y me dice que mi contraseña no es válida aunque estoy segura de que es correcta.,account_access,high,support
+2,2026-04-21 10:22:00,Carlos Pérez,carlos.perez@email.com,Cobro duplicado en mi suscripción,Este mes se me ha cobrado dos veces el plan mensual y necesito una solución cuanto antes.,billing,high,billing
+3,2026-04-21 10:40:00,Lucía Martín,lucia.martin@email.com,La plataforma va muy lenta,Cada vez que intento cargar el panel principal tarda muchísimo y a veces se queda en blanco.,technical_issue,medium,tech
+4,2026-04-21 11:05:00,David Romero,david.romero@email.com,Sugerencia para exportar datos,Estaría genial poder exportar los informes directamente en formato PDF porque ahora tengo que copiar todo manualmente.,feature_request,low,product
+5,2026-04-21 11:20:00,Marina Gil,marina.gil@email.com,Error al actualizar método de pago,Cuando intento cambiar mi tarjeta la web me da error y no guarda los nuevos datos.,billing,high,billing
+6,2026-04-21 11:35:00,Pablo Ruiz,pablo.ruiz@email.com,No recibo el correo para cambiar la contraseña,Llevo una hora intentando recuperar mi acceso pero no me llega el email para restablecer la contraseña.,account_access,high,support
+7,2026-04-21 11:50:00,Laura Díaz,laura.diaz@email.com,Necesito descargar mi factura,No encuentro dónde bajar la factura del último mes desde mi panel.,billing,medium,billing
+8,2026-04-21 12:05:00,Jorge Sánchez,jorge.sanchez@email.com,La app se cierra sola,Cada vez que entro en el apartado de informes la aplicación se cierra sola.,technical_issue,high,tech
+9,2026-04-21 12:20:00,Elena Torres,elena.torres@email.com,Sería útil una integración con Slack,Nos vendría muy bien poder conectar la plataforma con Slack para recibir avisos automáticos.,feature_request,low,product
+10,2026-04-21 12:40:00,Raúl Vega,raul.vega@email.com,Cambio de datos de empresa,Necesito actualizar los datos de mi empresa y no sé en qué sección hacerlo.,other,low,support
+11,2026-04-21 13:00:00,Sara Moreno,sara.moreno@email.com,No puedo subir archivos,Intento adjuntar un documento en un ticket y la plataforma no me deja subirlo.,technical_issue,medium,tech
+12,2026-04-21 13:15:00,Adrián Castro,adrian.castro@email.com,Quiero solicitar un reembolso,Cancelé el servicio hace dos días y necesito que me devolváis el dinero.,billing,high,billing
+13,2026-04-21 13:35:00,Claudia Herrera,claudia.herrera@email.com,Mi cuenta ha sido bloqueada,Después de varios intentos fallidos ahora no puedo acceder a mi cuenta.,account_access,high,support
+14,2026-04-21 13:50:00,Mario León,mario.leon@email.com,El panel no carga en Safari,En Chrome funciona pero en Safari la página principal no carga nunca.,technical_issue,medium,tech
+15,2026-04-21 14:10:00,Nuria Gil,nuria.gil@email.com,Me gustaría tener modo oscuro,Trabajo muchas horas con la herramienta y un modo oscuro sería muy útil.,feature_request,low,product

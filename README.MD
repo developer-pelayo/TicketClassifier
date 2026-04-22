@@ -18,6 +18,7 @@ The project reads a CSV file with support tickets, applies rule-based classifica
   - `assigned_team`
 - Evaluates predictions against labeled examples
 - Saves output to `output/predictions.csv`
+- Includes a simple Streamlit web interface for live ticket classification
 
 ## Project structure
 

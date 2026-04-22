@@ -67,3 +67,19 @@ def assign_team(category):
         return "product"
     else:
         return "support"
+    
+
+def predict_ticket(subject, message):
+    text = (subject + ". " + message).lower()
+
+    category = classify_category(text)
+    urgency = classify_urgency(text, category)
+    team = assign_team(category)
+
+    return {
+        "category": category,
+        "urgency": urgency,
+        "team": team
+    }
+
+
